@@ -1,7 +1,7 @@
 url: https://tts.smartgic.io/mimic/status
-status: up
-code: 200
-responseTime: 190
-lastUpdated: 2026-12-07T04:06:36.876Z
+status: down
+code: 530
+responseTime: 44
+lastUpdated: 2026-12-08T08:36:52.913Z
 startTime: 2023-06-30T22:31:40.000Z
 generator: Upptime <https://github.com/upptime/upptime>
